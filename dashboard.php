@@ -7,21 +7,14 @@ if (!isset($_SESSION['logged_in'])) {
 }
 ?>
 
-
 <!DOCTYPE html>
 <html>
-<head>
-    <title>Dashboard</title>
-</head>
 <body>
 
-<h2>Welcome to Dashboard 🎉</h2>
-<p>You are logged in as: <b><?php echo $_SESSION['student_id']; ?></b></p>
+<h2>Dashboard</h2>
+<p>Logged in as <b><?php echo $_SESSION['student_id']; ?></b></p>
 
-<nav>
-    <a href="dashboard.php">Home</a> |
-    <a href="logout.php">Logout</a>
-</nav>
+<a href="logout.php">Logout</a>
 
 </body>
 </html>

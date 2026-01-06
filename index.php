@@ -2,32 +2,60 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Student Portal | Home</title>
+    <title>Student Grade Portal</title>
+
     <style>
-        body { font-family: Arial, sans-serif; text-align: center; margin-top: 50px; }
-        .container { border: 1px solid #ccc; display: inline-block; padding: 20px; border-radius: 10px; }
-        .btn { 
-            display: inline-block; 
-            padding: 10px 20px; 
-            margin: 10px; 
-            text-decoration: none; 
-            background-color: #007bff; 
-            color: white; 
-            border-radius: 5px; 
+        body {
+            font-family: Arial, sans-serif;
+            background: #f6f0ff;
+            text-align: center;
+            padding-top: 120px;
         }
-        .btn-reg { background-color: #28a745; }
+
+        .card {
+            background: white;
+            width: 320px;
+            margin: auto;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #6f42c1;
+        }
+
+        .btn {
+            display: block;
+            margin: 12px 0;
+            padding: 12px;
+            text-decoration: none;
+            color: white;
+            border-radius: 25px;
+            font-weight: bold;
+        }
+
+        .login {
+            background-color: #f06292;
+        }
+
+        .register {
+            background-color: #8e7dff;
+        }
+
+        .btn:hover {
+            opacity: 0.9;
+        }
     </style>
 </head>
 <body>
 
-    <div class="container">
-        <h2>Welcome to the Student Grade Portal</h2>
-        <p>Please choose an option below to continue:</p>
-        
-        <a href="login.php" class="btn">Login</a>
-        
-        <a href="register.php" class="btn btn-reg">Register</a>
+    <div class="card">
+        <h2>Student Portal</h2>
+
+        <a href="login.php" class="btn login">Login</a>
+        <a href="register.php" class="btn register">Register</a>
     </div>
 
 </body>
-</html>
+</html
